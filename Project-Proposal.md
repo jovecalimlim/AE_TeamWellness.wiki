@@ -46,10 +46,10 @@ We will first be looking at various data sets that look at employee stress level
 
 #### 4.0 Info Visualizations
 
-![Figure 1](images/info1.png)
+![Figure 1 of WHO Infographic](https://github.com/jovecalimlim/AE_TeamWellness/blob/master/images/info1.png)
 _Figure 1. The first part of this infographic by the World Health Organization introduces the problem area of mental health in the workplace by putting into perspective the amount of effort and money that is being spent on mental wellbeing. This graphic is useful to us because it gives us an idea of what companies are prioritizing in terms of their employees._
 
-![Figure 2](images/info2.png)
+![Figure 2 of WHO Infographic](https://github.com/jovecalimlim/AE_TeamWellness/blob/master/images/info2.png)
 _Figure 2. The second part of this infographic by the World Health Organization shows what kind of services and policies being put into place in improving the mental health of employees across the world. This graphic is useful to us because it shows us what's currently being done to address the mental wellbeing of employees._
 
 #### 5.0 Team Coordination
