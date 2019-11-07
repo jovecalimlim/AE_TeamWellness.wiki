@@ -32,7 +32,7 @@ We will first be looking at various data sets that look at employee stress level
 
 #### 2.0 Research Questions
 
-* What is the biggest driver of mental illness in the workplace?
+* What are some big factors in the workplace that impact an employee's mental health?
 
 * What’s the most common mental health issue among workers?
 
