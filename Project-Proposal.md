@@ -34,7 +34,15 @@ We will first be looking at various data sets that look at employee stress level
 
 * What are some big factors in the workplace that impact an employee's mental health?
 
-* What’s the most common mental health issue among workers?
+* What’s are some of the common mental health issues among different demographics of people based on:
+
+1. Age
+
+2. Gender
+
+3. Occupation
+
+4. Geography
 
 #### 3.0 Possible Data Sets
 
