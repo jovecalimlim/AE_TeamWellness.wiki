@@ -32,7 +32,7 @@ We will first be looking at various data sets that look at employee stress level
 
 #### 2.0 Research Questions
 
-* What are some big factors in the workplace that impact an employee's mental health?
+* What are some of the factors in the workplace that have an impact on an employee's mental health?
 
 * What’s are some of the common mental health issues among different demographics of people based on:
   * Age
