@@ -3,7 +3,7 @@
 #### Project Get Better By Any Means Necessary
 
 _Ryan Bogatez_  
-_Samuel Chris_  
+_Samuel Christ_  
 _Jove Calimlim_  
 _Eugene Lim_
 
