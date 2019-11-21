@@ -60,12 +60,12 @@ The research questions that are guiding us along our project are:
  3. We accessed this data through OSMI's official website, where they host their data sets on Kaggle, free and available for anyone to use.
  4. An observation within this data set is a single individual's responses to the entire survey. Each individual is presumed to be a tech worker or involved in the open source community.
  5. Each observation's variables are all answers to a question on the survey, which could be a number (their age, how many employees are in their company, etc.), a custom string of text (what mental issue are you dealing with?), a binary response (are you self-employed?), or a a nominal response (how willing would you be to share with friends and family that you have a mental illness?). The following are some categories (survey questions) that are used (27 in total in each survey):
-   * age
-   * gender
-   * phys_health_interview
-   * tech_company
-   * care_options
-   * family_history
+    * age
+    * gender
+    * phys_health_interview
+    * tech_company
+    * care_options
+    * family_history
  6. We are using three data sets from OSMI. Each data set is a year that the survey was conducted, which in our case are 2016, 2017, and 2018. Each data set has 27 variables, which represent the 27 survey questions. For the 2016 data set, there are over 1400 responses. For the 2017 data set, there are over 756 observations. For the 2018 data set, there are over 400 responses.
  7. In these dat sets, tech workers and open source community members are represented in this data set, as that is the target audience. This data set does not include employees of other fields, such as business, retail, food workers, etc.
 
@@ -88,14 +88,14 @@ With all variations of Figure 2, we plan on using these bar charts to get an ins
 #### 5.0 Technical Description of our Shiny application
 
 1. For our Shiny app, we are loading our .csv files into our Analysis.R files, and then using the source() command within our app.R file to load our Analysis.R files to access the data, variables, and plots that we've created.
-2. The major libraries that we used for our analysis and Shiny app were:
-  * dplyr
-  * shiny
-  * leaflet
-  * ggplot
-  * plotly
-  * knitr
-  * tigris
+2. The major libraries that we used for our analysis and Shiny app were
+   * dplyr
+   * shiny
+   * leaflet
+   * ggplot
+   * plotly
+   * knitr
+   * tigris
 3. For organizing our files, we stored our files on Github. We have our .csv files in a /data folder in the root of our Github repo. Any images for our reports are stored in a /image folder in the root of our Github repo. Our Shiny app is stored in a /p2_shinyapp folder in the root of our Github repo, which also contains our Analysis.R files where we wrangled the data and did our cleaning and analysis.
 
 #### 6.0 Conclusion
