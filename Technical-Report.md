@@ -44,13 +44,9 @@ We will first be looking at various data sets that look at employee stress level
 
 The research questions that are guiding us along our project are:
 
-* What are some factors in the technology workplace (i.e. hours worked, number of employees in company, etc.) that have an impact on an employee's mental health?
+* What states of the United States seem to have a higher proportion of their tech workers affected by mental illnesses compared to other states?
 
-* What’s are some of the common mental health issues among different demographics of people  in the tech field based on:
-   * Age
-   * Gender
-   * Job Title
-   * Geography
+* Within each state, what mental health illnesses/disorders are people in the tech field dealing with?
 
 #### 3.0 Our Data Sets
 
