@@ -139,3 +139,7 @@ Until this point, I learned a lot about how to collect and analyze data. I am sa
 
 Eugene:
 The project so far has been very eye-opening for me. I came to realize that there is no one correct way to wrangle data and display a visualization. Additionally, it was hard to create an interactive map when the data set itself didn’t have latitude and longitude coordinates. I did a lot of independent research to create the map. I learned to be comfortable not knowing everything and open myself to online forums for help. Overall, I believe this project has helped me become confident in analyzing and working with data.
+
+### Appendix 3: Use of Envisioning Cards
+
+We used the envisioning cards to help guide how we wanted to perform analysis on our data sets and what questions we could potentially ask that would guide our work further. For example, we used the "Long-Term Health and Well-Being" card to see what kind of mental effects our analysis and Shiny app would have on people who we're impacted by mental illness, as we did not want to stress people out further but to raise awareness.
