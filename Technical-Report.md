@@ -118,13 +118,13 @@ Since we have over 20 columns of variables, we will only include the ones that w
 
 | Variable Name                                  | Description                                                                                   | Data Type |
 |------------------------------------------------|-----------------------------------------------------------------------------------------------|-----------|
-| what.country.do.you.live.in                    | What country do you live in?                                                                  | Nominal   |
-| what us.state.or.territory.do.you.live.in      | If in the US, what state/territory do you live in?                                            | Nominal   |
-| do.you.currently.have.a.mental.health.disorder | Do you currently have a mental health disorder?                                               | Nominal   |
-| gender                                         | What is your gender?                                                                          | Nominal   |
-| phys.health.interview                          | Do you feel comfortable talking about your physical health in a job interview?                | Nominal   |
-| mental.health.interview                        | Do you feel comfortable talking about your mental health in a job interview?                  | Nominal   |
-| supervisor                                     | Do you feel comfortable talking to your supervisor about your mental health in the workplace? | Nominal   |
+| what.country.do.you.live.in                    | What country do you live in?                                                                  | Nominal, Character   |
+| what us.state.or.territory.do.you.live.in      | If in the US, what state/territory do you live in?                                            | Nominal, Character   |
+| do.you.currently.have.a.mental.health.disorder | Do you currently have a mental health disorder?                                               | Nominal, Character   |
+| gender                                         | What is your gender?                                                                          | Nominal, Character   |
+| phys.health.interview                          | Do you feel comfortable talking about your physical health in a job interview?                | Nominal, Character   |
+| mental.health.interview                        | Do you feel comfortable talking about your mental health in a job interview?                  | Nominal, Character   |
+| supervisor                                     | Do you feel comfortable talking to your supervisor about your mental health in the workplace? | Nominal, Character   |
 
 ### Appendix 2: Reflection
 
